@@ -1,0 +1,172 @@
+{
+ "format": "asli-registry-1",
+ "manufacturer": "Demo Pharma Ltd. (sample)",
+ "updated": "2026-12-09T07:25:01.234Z",
+ "publicKey": {
+  "kty": "EC",
+  "crv": "P-256",
+  "x": "QCBEgHfwNCsKdAvz8AGePmpl8c68il48Rw4LT2cr4Kw",
+  "y": "6n1u3bOspYN3tFnULZ6ZeJYYaMfrqiHOaSamZsFOVWU"
+ },
+ "packs": [
+  {
+   "id": "ASLI-MED-001",
+   "serial": "EWMF-MEZW-XCJS",
+   "product": "Paracetamol 650 mg",
+   "pack": "Strip of 15 tablets",
+   "batch": "DPL26K117",
+   "mfd": "2026-11",
+   "exp": "2029-10",
+   "mfr": "Demo Pharma Ltd. (sample)",
+   "status": "active",
+   "sig": "6ZMIqLQ0y13vFc2Kb9z_2d1EQTeK7nuOi_7824iXxydQ2-YMcVjfsZTzY8ik2r-Br4SDk0tRoUFCOscg4V5L0w"
+  },
+  {
+   "id": "ASLI-MED-002",
+   "serial": "WNPC-JATX-56VR",
+   "product": "Amoxicillin 500 mg",
+   "pack": "Strip of 10 capsules",
+   "batch": "DPL26J052",
+   "mfd": "2026-10",
+   "exp": "2028-09",
+   "mfr": "Demo Pharma Ltd. (sample)",
+   "status": "active",
+   "sig": "j-wNi4dLFaLZkaRADX5Y1HNRCfUkL-kclxaxObxUb8Dy2IYfxcrVBlHWkd0jtWjRCD5cJePKuBG2nWJYsZGlEw"
+  },
+  {
+   "id": "ASLI-MED-003",
+   "serial": "W4B3-AHX6-BAS2",
+   "product": "Metformin 500 mg SR",
+   "pack": "Strip of 15 tablets",
+   "batch": "DPL25C031",
+   "mfd": "2025-03",
+   "exp": "2027-02",
+   "mfr": "Demo Pharma Ltd. (sample)",
+   "status": "recalled",
+   "sig": "iXOMJrHKBOkB03jKeMeMrZHUaj5eGhMlbgmyVArIqQyw7JqVhaovTUrY2rs-tp98KMmcvpWfq9xitJk9hEneWQ",
+   "reason": "Batch DPL25C031 recalled by the manufacturer after a failed dissolution test (sample notice)."
+  },
+  {
+   "id": "ASLI-MED-004",
+   "serial": "QLQA-XHGV-6XCP",
+   "product": "Cetirizine 10 mg",
+   "pack": "Strip of 10 tablets",
+   "batch": "DPL23L210",
+   "mfd": "2023-12",
+   "exp": "2025-11",
+   "mfr": "Demo Pharma Ltd. (sample)",
+   "status": "active",
+   "sig": "KGBF58Cv-rtotwO81OyspqlZK8YctveyUUiSPo0jIMxEojF0dXl9X6jQnBCFcouiTmINDtXM6XT9G72WiN3Eaw"
+  },
+  {
+   "id": "ASLI-MED-005",
+   "serial": "SNZ4-ASXT-HT5R",
+   "product": "Azithromycin 500 mg",
+   "pack": "Strip of 3 tablets",
+   "batch": "DPL26H044",
+   "mfd": "2026-08",
+   "exp": "2028-07",
+   "mfr": "Demo Pharma Ltd. (sample)",
+   "status": "active",
+   "sig": "kkIVXMFSkwxRsRcUMOA64m_Xoq-P0JziawxqmHYW48751CJPnGWfoGUxJf2m2dEqV2LTeAnr4UIUG3xRoVIoxQ"
+  },
+  {
+   "id": "ASLI-MED-006",
+   "serial": "YBQ2-PRYA-TMMD",
+   "product": "Pantoprazole 40 mg",
+   "pack": "Strip of 15 tablets",
+   "batch": "DPL26G118",
+   "mfd": "2026-07",
+   "exp": "2028-06",
+   "mfr": "Demo Pharma Ltd. (sample)",
+   "status": "active",
+   "sig": "PXnxxjdjbjYgEGOeQ9vGge_DFURPfEjWZkYcNSR-yCX2HcOOACJMKx2l2011XgbUhDlwWKwNJ9lIVMPZ0_rwqg"
+  },
+  {
+   "id": "ASLI-MED-007",
+   "serial": "7NQC-6XPB-HG4S",
+   "product": "Vitamin D3 60,000 IU",
+   "pack": "Pack of 4 softgels",
+   "batch": "DPL26K203",
+   "mfd": "2026-11",
+   "exp": "2028-10",
+   "mfr": "Demo Pharma Ltd. (sample)",
+   "status": "active",
+   "sig": "M13fzP_67vTcP0NMObB8o8Lbq9FmuNUrc4sHuJZszhZwZsPZWNEFDmsUbeViIHRXRfjgvmNZ3nHkZWd9IoEejg"
+  },
+  {
+   "id": "ASLI-MED-008",
+   "serial": "WWE6-7XQH-X3TT",
+   "product": "Ibuprofen 400 mg",
+   "pack": "Strip of 15 tablets",
+   "batch": "DPL26I077",
+   "mfd": "2026-09",
+   "exp": "2029-08",
+   "mfr": "Demo Pharma Ltd. (sample)",
+   "status": "active",
+   "sig": "Cax4h3nGrXbx3CwyScO6Wq41Vgfr5wxjxGkifjIawhOSNtZz9CJpi4zZp7Ca0tTBOWgqGLpBrW0FidGs4359wg"
+  }
+ ],
+ "demoScans": {
+  "ASLI-MED-002": [
+   {
+    "t": "2026-12-08T13:10:00Z",
+    "city": "Pune",
+    "dev": "seed-a",
+    "res": "ok"
+   }
+  ],
+  "ASLI-MED-005": [
+   {
+    "t": "2026-12-07T10:05:00Z",
+    "city": "Hyderabad",
+    "dev": "seed-i",
+    "res": "bad"
+   }
+  ],
+  "ASLI-MED-006": [
+   {
+    "t": "2026-12-05T05:22:00Z",
+    "city": "Delhi",
+    "dev": "seed-b",
+    "res": "ok"
+   },
+   {
+    "t": "2026-12-05T11:48:00Z",
+    "city": "Delhi",
+    "dev": "seed-c",
+    "res": "warn"
+   },
+   {
+    "t": "2026-12-06T04:15:00Z",
+    "city": "Lucknow",
+    "dev": "seed-d",
+    "res": "bad"
+   },
+   {
+    "t": "2026-12-06T09:02:00Z",
+    "city": "Patna",
+    "dev": "seed-e",
+    "res": "bad"
+   },
+   {
+    "t": "2026-12-07T06:30:00Z",
+    "city": "Patna",
+    "dev": "seed-f",
+    "res": "bad"
+   },
+   {
+    "t": "2026-12-07T14:41:00Z",
+    "city": "Kolkata",
+    "dev": "seed-g",
+    "res": "bad"
+   },
+   {
+    "t": "2026-12-08T08:19:00Z",
+    "city": "Guwahati",
+    "dev": "seed-h",
+    "res": "bad"
+   }
+  ]
+ }
+}
